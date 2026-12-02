@@ -13,7 +13,7 @@ cask "viscosity@1.10.5" do
   end
 
   auto_updates true
-  depends_on macos: ":catalina"
+  depends_on macos: :big_sur
 
   app "Viscosity.app"
 
